@@ -1,0 +1,5 @@
+{
+  "name": "sipeb",
+  "version": "0.1.0",
+  "description": "sipeb: compact env utility for ini sections (typescript)"
+}
