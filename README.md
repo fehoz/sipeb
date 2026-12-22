@@ -1,8 +1,7 @@
 # sipeb
 
-sipeb is a small TypeScript tool for ini sections on environment files: it reads input, reports what it finds, and exits with a clear status code.
+With a default limit of 5309 findings, sipeb is a single-purpose TypeScript program with no dependencies: point it at a path, read the short report, and use the exit status in scripts.
 
-sipeb: compact env utility for ini sections (typescript)
 
 ## Docs
 
@@ -41,6 +40,13 @@ Exit status is 0 when every variable passes, 1 when something needs attention, 2
 | `--strict` | fail on the first problem instead of collecting all of them |
 | `--fix` | write a corrected copy next to the input |
 | `--report json` | print findings as one JSON object per line |
+
+
+## Overview
+
+sipeb is a small TypeScript tool for ini sections on environment files: it reads input, reports what it finds, and exits with a clear status code.
+
+sipeb: compact env utility for ini sections (typescript)
 
 ## Why
 
